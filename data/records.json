@@ -1,0 +1,19 @@
+[
+  {
+    "id": "7aca9aa5-99c5-4a9c-a31f-fe22534af2eb",
+    "fullName": "Akash",
+    "age": 23,
+    "gender": "Male",
+    "heightCm": 150.0,
+    "weightKg": 60.0,
+    "temperatureC": 95.0,
+    "bloodPressure": "100/60",
+    "lastUpdated": "2026-01-08",
+    "medicalHistory": [
+      {
+        "date": "2003-12-12",
+        "description": "Leg Injury"
+      }
+    ]
+  }
+]
